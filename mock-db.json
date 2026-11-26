@@ -1,0 +1,49 @@
+{
+  "employees": [
+    {
+      "id": "32ec",
+      "name": "andi permadi",
+      "email": "andipermadi001@gmail.com",
+      "age": 21
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Laptop",
+      "price": 1200
+    },
+    {
+      "id": "2",
+      "name": "Smartphone",
+      "price": 800
+    },
+    {
+      "id": "3",
+      "name": "Tablet",
+      "price": 600
+    },
+    {
+      "id": "4",
+      "name": "Headphones",
+      "price": 150
+    }
+  ],
+  "todos": [
+    {
+      "id": "1",
+      "title": "Learn React",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Build a Todo App",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Master React Router",
+      "completed": false
+    }
+  ]
+}

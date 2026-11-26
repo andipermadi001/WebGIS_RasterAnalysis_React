@@ -1,0 +1,72 @@
+/* sidebar style */
+/* sidebar.css */
+.upload-raster {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* jarak icon dan text */
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #e5e7fb;
+  color: #333;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-raster i {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ccd6f9; /* warna soft */
+  color: #4f46e5; /* indigo */
+  font-size: 18px;
+}
+
+.upload-raster:hover {
+  background: #eef2ff;
+}
+
+.upload-raster span {
+  flex: 1;
+}
+
+.showData {
+  height: 200px;
+  width: 100%;
+  background-color: rgb(234, 234, 235);
+}
+
+.panel {
+  background-color: rgb(153, 153, 251);
+  border-radius: 10px;
+  margin: 20px;
+  overflow: hidden;
+}
+
+.upload-raster-content {
+  height: max-content;
+  width: 350px;
+  background-color: #e5e7fb;
+}
+
+.upload-raster-content h1 {
+  font-size: 20px;
+  padding: 10px 20px;
+  background: #adb4ff;
+  font-weight: bold;
+  color: white;
+}
+
+.dropzone {
+  margin: 20px;
+
+  padding: 20px;
+  border: 2px dashed #1e06d1;
+  border-radius: 5px;
+  text-align: center;
+  cursor: pointer;
+}

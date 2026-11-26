@@ -1,0 +1,3 @@
+1. mock db itu db buatan untuk latihan api calls, menggunakan jsonserver
+2. udh di install secara global
+3. cara menyalakan di port 2000 --> json-server mock-db.json -p 2000

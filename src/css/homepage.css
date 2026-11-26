@@ -1,0 +1,55 @@
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+.homepage-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hero dengan animasi gradient */
+.hero-section {
+  position: relative;
+  min-height: 90vh;
+  width: 100%;
+  color: white;
+  overflow: hidden;
+  background: linear-gradient(-45deg, #1e3c72, #2a5298, #2193b0, #6dd5ed);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+.section-full {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+}
+
+.funny-card {
+  border-radius: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.parallax-bg {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  font-size: 12rem;
+  opacity: 0.1;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
